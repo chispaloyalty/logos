@@ -2,4 +2,5 @@
 .wrangler
 node_modules
 wrangler.jsonc
+worker.js
 .assetsignore
